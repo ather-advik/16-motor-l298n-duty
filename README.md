@@ -29,6 +29,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 This estimate ignores motor back-EMF, load, current dependence of the L298N drop, switching losses, heating, and supply sag. It does not choose safe hardware settings; measure the actual driver and motor under supervised test conditions.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
