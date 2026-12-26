@@ -12,7 +12,7 @@ From the repository root in PowerShell:
 
 ```powershell
 $env:PYTHONPATH = "src"
-py -m motor_l298n_duty "{"target_v":6,"supply_v":9,"driver_drop_v":2}"
+py -m motor_l298n_duty '{"target_v":6,"supply_v":9,"driver_drop_v":2}'
 ```
 
 The example is a reference calculation, not a measurement. The public function can also be imported directly from the package shown in `src/`.
